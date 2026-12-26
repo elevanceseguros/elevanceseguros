@@ -3352,4 +3352,30 @@ export const latestPostsData = [
 <p class="text-sm text-slate-600 mb-4">Conteúdo informativo. Aceitação, coberturas e valores dependem do produto e da proposta. Fonte consultada em 25/12/2026: <a class="underline" href="https://www.gov.br/susep/pt-br/assuntos/meu-futuro-seguro/seguros-previdencia-e-capitalizacao/seguros/seguro-de-vida-e-acidentes-pessoais">Susep — seguro de vida, inclusão de dependentes e regras para menores de 14 anos</a>.</p>
 <div class="bg-[#0d1f3c] text-white rounded-2xl p-7 my-10"><h2 class="text-2xl font-black mb-3">Compare as propostas com e sem dependentes</h2><p class="mb-5">Informe o CNPJ, o número de titulares e o perfil geral dos dependentes que pretende incluir. A Elevance ajuda a comparar as opções dos parceiros autorizados para o seu grupo.</p><a href="https://wa.me/5511920144864" target="_blank" rel="noopener noreferrer" class="inline-block bg-[#f4c542] text-[#0d1f3c] font-black px-6 py-3 rounded-xl">Cotar seguro de vida em grupo com a Elevance</a></div>`,
   },
+  {
+    id: 249,
+    slug: 'seguro-auto-vidros-basico-ou-completo-franquia',
+    title: 'Seguro Auto com Vidros Básico ou Completo: O Que Comparar na Cotação?',
+    date: '26 Dez, 2026',
+    category: 'Seguro Auto',
+    readTime: '5 min',
+    image: 'https://images.unsplash.com/photo-1449965408869-eaa3f722e40d?auto=format&fit=crop&q=80&w=800',
+    excerpt: 'Compare peças cobertas, franquia por item, rede de atendimento e calibração de câmera antes de contratar cobertura de vidros.',
+    content: `<p class="mb-4">“Vidros completo” no resumo da cotação não diz se o farol de LED, o teto panorâmico ou a calibração da câmera do para-brisa entram no atendimento. Se você está entre dois orçamentos, peça a lista de peças de cada pacote e compare o desembolso para o dano que mais pesa no seu carro.</p>
+<h2 class="text-2xl font-black mt-8 mb-4">O que muda entre as opções?</h2>
+<p class="mb-4">Os nomes dos pacotes variam. Use “básico” e “completo” como rótulos de comparação, nunca como promessa de cobertura. A Susep informa que, quando a cobertura reúne itens independentes como vidros, faróis e retrovisores, o contrato pode prever franquia única ou por item.</p>
+<div class="overflow-x-auto my-6"><table class="w-full text-left"><thead><tr><th scope="col">Se sua prioridade é…</th><th scope="col">Peça para conferir…</th></tr></thead><tbody>
+<tr><td>Proteger os vidros mais usados</td><td>Para-brisa, vidro traseiro e laterais: quais entram, quando há reparo e quanto custa a troca.</td></tr>
+<tr><td>Evitar surpresa com peças caras</td><td>Faróis e lanternas de LED, retrovisores, teto panorâmico: se constam e quais componentes são excluídos.</td></tr>
+<tr><td>Manter os equipamentos do carro funcionando</td><td>Se a peça é compatível com câmera, sensores e desembaçador; quem executa e quem paga a calibração quando o fabricante exige.</td></tr>
+<tr><td>Ser atendido fora da sua cidade</td><td>Rede nas regiões em que circula, autorização prévia e possibilidade ou não de reembolso.</td></tr>
+</tbody></table></div>
+<h2 class="text-2xl font-black mt-8 mb-4">Compare dois cenários, não só a mensalidade</h2>
+<p class="mb-4">Imagine duas propostas fictícias: aumento anual de R$ 180 e franquia de R$ 450 para a troca do para-brisa na primeira; aumento de R$ 300 e franquia de R$ 350 na segunda. Sem acionamento, o adicional é R$ 180 contra R$ 300. Com uma troca elegível, os custos do adicional mais a franquia seriam R$ 630 e R$ 650. Isso não é preço de mercado: serve para comparar propostas reais com a mesma cobertura de casco e entender o que muda se houver uma segunda peça danificada.</p>
+<h2 class="text-2xl font-black mt-8 mb-4">O que pedir por escrito antes de contratar</h2>
+<ol class="list-decimal pl-6 space-y-2 mb-4"><li>Tabela de peças, franquias e limites de uso por vigência.</li><li>Critério para reparo ou substituição e tratamento de película e acessórios.</li><li>Disponibilidade da peça para a versão exata do veículo e tratamento de câmera ou sensor instalado no vidro.</li><li>Rede de atendimento, autorização prévia e regra para danos anteriores à contratação.</li><li>Diferença entre acionar o pacote de vidros por um dano isolado e acionar o casco quando o vidro é atingido em uma colisão com outros danos.</li></ol>
+<p class="mb-4">Veja também <a class="underline" href="/blog/franquia-reduzida-normal-seguro-auto-comparar">como comparar a franquia do casco</a> e <a class="underline" href="/blog/seguro-auto-carro-garantia-oficina-referenciada-concessionaria">o que conferir sobre oficina em carros na garantia</a>.</p>
+<p class="text-sm text-slate-600 mb-4">Conteúdo informativo. As condições da apólice determinam itens, limites, rede, aceitação e franquia. Fonte consultada em 26/12/2026: <a class="underline" href="https://www.gov.br/susep/pt-br/assuntos/meu-futuro-seguro/seguros-previdencia-e-capitalizacao/seguros/seguro-de-automoveis">Susep — seguro de automóveis</a>.</p>
+<div class="bg-[#0d1f3c] text-white rounded-2xl p-7 my-10"><h2 class="text-2xl font-black mb-3">Compare a cobertura para o seu carro</h2><p class="mb-5">Envie marca, modelo, ano, versão e os itens que quer proteger. A Elevance compara as opções dos parceiros autorizados e ajuda a conferir franquias e rede antes de contratar.</p><a href="https://wa.me/5511920144864" target="_blank" rel="noopener noreferrer" class="inline-block bg-[#f4c542] text-[#0d1f3c] font-black px-6 py-3 rounded-xl">Cotar seguro auto com a Elevance</a></div>`,
+  },
 ];
